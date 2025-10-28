@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fiyat Takip Botu PRO</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>💸 Fiyat Takip Botu PRO</h1>
+  </header>
+
+  <main>
+    <section class="form-section glass">
+      <h2>Yeni Ürün Ekle</h2>
+      <form id="addProductForm">
+        <label>Ürün İsmi</label>
+        <input type="text" id="productName" placeholder="Örnek: iPhone 15 Pro" required />
+
+        <label>Site Seç</label>
+        <select id="siteSelect">
+          <option value="Trendyol">Trendyol</option>
+          <option value="Hepsiburada">Hepsiburada</option>
+          <option value="Amazon">Amazon</option>
+        </select>
+
+        <label>Bildirimi Gönder (E-posta)</label>
+        <input type="email" id="email" placeholder="mail@example.com" required />
+
+        <label>Uygulama Şifresi</label>
+        <input type="password" id="password" placeholder="Gmail uygulama şifresi" required />
+
+        <button type="submit">Ekle 🚀</button>
+      </form>
+    </section>
+
+    <section class="table-section glass">
+      <h2>Takip Edilen Ürünler</h2>
+      <table id="productTable">
+        <thead>
+          <tr>
+            <th>Ürün</th>
+            <th>Site</th>
+            <th>Son Fiyat</th>
+            <th>Fiyat Geçmişi</th>
+            <th>İşlem</th>
+          </tr>
+        </thead>
+        <tbody id="productTableBody"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <div id="loading" class="hidden">🔄 Fiyat kontrol ediliyor...</div>
+
+  <footer>
+    <p>© 2025 <strong>Fiyat Takip Botu PRO</strong> | <a href="#">GitHub'da Gör</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
